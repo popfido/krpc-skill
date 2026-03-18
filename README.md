@@ -2,7 +2,7 @@
 
 `krpc-python-docs` is a Claude/Codex skill for querying the live Kerbal Space Program, a.k.a. [kRPC](https://krpc.github.io/krpc/) Python documentation.
 
-It replaces the old MCP-server approach with:
+It includes:
 
 - a root-level skill layout with [`SKILL.md`](/Users/Fido/workspace/krpc-skill/SKILL.md), [`scripts/`](/Users/Fido/workspace/krpc-skill/scripts), and [`references/`](/Users/Fido/workspace/krpc-skill/references)
 - live-query helper scripts
