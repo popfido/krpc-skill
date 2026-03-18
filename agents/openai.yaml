@@ -1,0 +1,7 @@
+interface:
+  display_name: "kRPC Python Docs"
+  short_description: "Query live kRPC Python docs"
+  default_prompt: "Use $krpc-python-docs to look up the live kRPC Python docs before answering."
+
+policy:
+  allow_implicit_invocation: true
