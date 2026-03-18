@@ -1,6 +1,6 @@
 # krpc-python-docs
 
-`krpc-python-docs` is a Claude/Codex skill for querying the live kRPC Python documentation.
+`krpc-python-docs` is a Claude/Codex skill for querying the live [kRPC](https://krpc.github.io/krpc/) Python documentation.
 
 It replaces the old MCP-server approach with:
 
